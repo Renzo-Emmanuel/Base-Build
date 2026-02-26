@@ -1,0 +1,25 @@
+
+{
+    "name": "01212026Seal",
+    "description": "pogi",
+    "symbol": "renzo",
+    "image": "https://red-calm-caribou-460.mypinata.cloud/ipfs/bafkreiaczmjobex6vpmeao4g7q4pkkhajpkzjaaok4kks6gibhi37fnht4",
+    "attributes": [
+        {
+            "trait_type": "event",
+            "value": "AARON"
+        },
+        {
+            "trait_type": "year",
+            "value": "2025"
+        },
+        {
+            "trait_type": "region",
+            "value": "Luzon"
+        },
+        {
+            "trait_type": "website",
+            "value": "selyo.quest"
+        }
+    ]
+}
